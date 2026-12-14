@@ -1,0 +1,126 @@
+.top-shape {
+    position: fixed;       /* stays in place when scrolling */
+    top: 0;                /* align to top of screen */
+    left: 0;               /* align to left */
+    width: 100%;           /* full width */
+    height: 120px;          /* shape height */
+   background-image: linear-gradient(to top right, #D35FAC, #cc7db2, #ffff, #D35FAC); /* pink and white gradient*/
+    z-index: 2;         /* makes it stays above other elements */
+}
+
+.nav-bar {
+    position: fixed;       
+    top: 120px;               
+    left: 0;               
+    width: 1520px;           
+    height: 30px;          
+   background-color:#ffb1e5;
+    z-index: 2;         
+}
+
+/* keeps the title spaced from the top of the page*/
+.content {
+    margin-top: 3px;   
+    padding: 5px;
+}
+
+.photo-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* images will appear in rows of 3 */
+    gap: 15px;
+    width: 100%;
+    margin: 0;
+}
+.image-box {
+    background-color: white;
+    padding: 15px 15px 65px 15px;
+    border: none;
+    margin: 0;
+}
+
+/* styles the text below the images*/
+.caption {
+    margin: 12px 0 -30px 0;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 13px;
+    font-weight: bold;
+    color: #000;
+}
+
+.image-box img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    display: block;
+}
+
+h3 {
+    position: fixed;
+    top: 125px;
+    left: 340px;
+    margin: 0;
+    z-index: 4;
+    word-spacing: 90px;
+    color: #ffff;
+}
+
+/* animated picture in background*/
+body {
+    margin: 20px;
+    background-color: #ffb1e5;
+    background-image: url("glitter1.gif");
+    background-repeat: repeat;
+    background-attachment: fixed;
+}
+
+.back-square {
+    position: relative;
+    margin-top: 150px;
+    left: 30px;
+    width: 950px;
+    min-height: 800px;
+    padding: 25px;
+    box-sizing: border-box;
+    background-color: #ffb1e5;
+    z-index: 1;
+}
+
+.white-square {
+  position: fixed;
+  top: 120px;
+  right: 0;
+  width: 450px;
+  height: 800px;
+  background-image: linear-gradient(to top right, #D35FAC, #cc7db2, #ffff, #D35FAC);
+}
+
+
+.gallery-image {
+    position: fixed;
+    top: 170px;
+    right: 30px;
+    width: 600px;
+    height: auto;
+    z-index: 1;
+}
+
+/*changes the cursor and how it looks when hovdering over something clickable*/
+body {
+cursor: url('cursor3.png') 0 0, auto;
+}
+
+a:hover {
+    cursor: url('hover1.png') 0 0, pointer;
+}
+
+/* main title */
+.p1 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+color: #ffff;
+font-size: 110px;
+position: fixed;
+top: -80px;
+z-index: 3;
+left: 50px;
+}
