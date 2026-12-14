@@ -2,6 +2,7 @@ Project Title: GLOSSED
 
 Website
 This is the link to my web-art project hosted on GitHub Pages:
+https://s0ph-13.github.io/MA1800-Introduction-to-Digital-Media-Practice/
 
 Project Description
 My project is a web-based artwork that takes you through the different years and eras of the internet. As the user goes through the different HTML pages on a fixed linear path, they can see how much internet culture has changed.
